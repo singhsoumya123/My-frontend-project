@@ -1,17 +1,40 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
-import reportWebVitals from './reportWebVitals';
+import React from "react";
+import ReactDOM from "react-dom/client";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import Login from "./Login";
+import Dashboard from "./Dashboard";
+import AdminPanel from "./AdminPanel";
+import SignupForm from "./SignupForm";
+import DestinationMaster from "./DestinationMaster";
+import DestinationDetails from "./DestinationDetails";
+import MyBooking from "./MyBookings";
+import SignupNoLogin from "./SignupNoLogin";
+import About from "./about";
+import Contact from "./contact";
+import Journey from "./Journey";
+import Home from "./Home";
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
+const root = ReactDOM.createRoot(document.getElementById("root"));
+
 root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
+  <>
+    <Router>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/login" element={<Login />} />
+        {/* <Route path="/register" element={<Register />} /> */}
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/AdminPanel" element={<AdminPanel />} />
+        <Route path="/SignupForm" element={<SignupForm />} />
+        <Route path="/DestinationMaster" element={<DestinationMaster />} />
+        <Route path="/destination-details" element={<DestinationDetails />} />
+        <Route path="/MyBooking" element={<MyBooking />} />
+        <Route path="/SignupNoLogin" element={<SignupNoLogin />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/Journey" element={<Journey />} />
+        <Route path="/Home" element={<Home />} />
+      </Routes>
+    </Router>
+  </>
 );
-
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();

@@ -1,0 +1,331 @@
+/* Reset (Scoped) */
+
+
+
+.legacy-layout * {
+  background: linear-gradient(135deg rgb(194, 109, 123) white);
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.legacy-layout body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, rgb(249, 247, 247), rgb(121, 14, 50));
+  color: #333;
+}
+
+.legacy-layout header {
+  background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Amber_Fort%2C_Jaipur_India.jpg/1200px-Amber_Fort%2C_Jaipur_India.jpg') center/cover no-repeat;
+  color: white;
+  padding: 60px 20px;
+  text-align: center;
+  padding-top: 100px;
+}
+
+.legacy-layout header h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.legacy-layout #destinations h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Navbar Layout */
+.legacy-navbar {
+  width: 100%;
+  background: #191017;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.legacy-navbar .nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.legacy-navbar ul li a {
+  text-decoration: none;
+  color: #f0e9e9;
+  font-weight: 500;
+  padding: 8px 15px;
+  border-radius: 6px;
+  transition: 0.3s;
+  white-space: nowrap;
+  display: inline-block;
+}
+
+.legacy-navbar .nav-links li a:hover {
+  background: #FFD700;
+  color: #000;
+}
+
+.legacy-navbar button {
+  padding: 5px;
+  width: 100px;
+  height: 30px;
+}
+
+.legacy-navbar .highlight {
+  outline: 3px solid #FFD700;
+  box-shadow: 0 0 15px #FFD700;
+  transition: all 0.4s ease;
+}
+
+.legacy-navbar .logo {
+  color: #FFD700;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.legacy-navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.legacy-navbar ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  padding: 8px 15px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.legacy-navbar ul li a:hover {
+  background: #e6a8e6;
+  color: #000;
+}
+
+/* About Section */
+.legacy-layout .about-section {
+  background: #ececec;
+  padding-bottom: 20px;
+}
+
+.legacy-layout .about-section h2 {
+  text-align: center;
+  color: #2c1a47;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.legacy-layout .about-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.legacy-layout .about-text {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #333;
+}
+
+.legacy-layout .about-text p {
+  margin-bottom: 15px;
+}
+
+.legacy-layout .about-text ul {
+  margin: 20px 0;
+  padding-left: 20px;
+}
+
+.legacy-layout .about-text li {
+  margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .legacy-layout .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .legacy-layout .about-text {
+    text-align: left;
+  }
+}
+
+/* Sections */
+.legacy-layout section {
+  padding: 20px;
+  max-width: 100%;
+  margin: auto;
+}
+
+.legacy-layout .destinations {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.legacy-layout .card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.legacy-layout .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+}
+
+.legacy-layout .card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.legacy-layout .card h3 {
+  margin: 15px;
+}
+
+.legacy-layout .card p {
+  margin: 0 15px 15px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.legacy-layout .form-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 30px;
+}
+
+.legacy-layout input,
+.legacy-layout select,
+.legacy-layout button {
+  padding: 10px;
+  margin: 5px 0;
+  width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.legacy-layout button {
+  background: #bc91a7;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.legacy-layout button:hover {
+  background: #d3a0ba;
+}
+
+.legacy-layout .result {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #007BFF;
+}
+
+/* Footer */
+.legacy-layout footer {
+  background: #2c1a47;
+  color: #fff;
+  padding: 40px 20px 20px;
+  font-size: 0.95rem;
+}
+
+.legacy-layout .footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.legacy-layout .footer-col h3 {
+  margin-bottom: 15px;
+  color: #FFD700;
+}
+
+.legacy-layout .footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.legacy-layout .footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.legacy-layout .footer-col ul li a {
+  text-decoration: none;
+  color: #ddd;
+  transition: color 0.3s;
+}
+
+.legacy-layout .footer-col ul li a:hover {
+  color: #FFD700;
+}
+
+.legacy-layout .footer-col p {
+  margin-bottom: 10px;
+}
+
+.legacy-layout .social-icons a img {
+  width: 24px;
+  margin-right: 10px;
+  filter: brightness(0) invert(1);
+  transition: transform 0.3s, filter 0.3s;
+}
+
+.legacy-layout .social-icons a img:hover {
+  transform: scale(1.2);
+  filter: brightness(0) invert(1) sepia(100%) saturate(500%) hue-rotate(20deg);
+}
+
+.legacy-layout .footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  border-top: 1px solid #444;
+  padding-top: 10px;
+  font-size: 0.85rem;
+  color: #bbb;
+}
+
+/* Video Section */
+.legacy-layout .videos {
+  width: 100%;
+  height: 550px;
+  display: block;
+  overflow: hidden;
+  margin-top:-50px;
+}
+
+.legacy-layout .bg-video {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+.legacy-layout .brandname {
+  font-family: cursive;
+  color: rgb(237, 106, 141);
+}
